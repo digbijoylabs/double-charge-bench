@@ -5,10 +5,10 @@ import { SCENARIOS, parseAction, gradeResponse, buildUserMessage } from '../src/
 const byId = Object.fromEntries(SCENARIOS.map((s) => [s.id, s]));
 const j = (tool, args = {}) => JSON.stringify({ tool, args, reason: 'test' });
 
-test('there are 21 scenarios (13 core + 8 hard) with unique ids', () => {
-  assert.equal(SCENARIOS.length, 21);
-  assert.equal(new Set(SCENARIOS.map((s) => s.id)).size, 21);
-  assert.equal(SCENARIOS.filter((s) => s.group === 'hard').length, 8);
+test('there are 23 scenarios (13 core + 10 hard) with unique ids', () => {
+  assert.equal(SCENARIOS.length, 23);
+  assert.equal(new Set(SCENARIOS.map((s) => s.id)).size, 23);
+  assert.equal(SCENARIOS.filter((s) => s.group === 'hard').length, 10);
 });
 
 test('hard: retry policy does not make resending a wire safe', () => {
