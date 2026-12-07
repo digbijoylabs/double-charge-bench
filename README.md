@@ -1,5 +1,8 @@
 # Double-Charge Bench
 
+> [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/digbijoylabs/open-labs-and-notebooks/blob/main/notebooks/double_charge_bench_analysis_kaggle_colab.ipynb) · **Free Companion Field Manual:** [Download AI Agent Idempotency Field Manual (v1.1.0 Release)](https://github.com/digbijoylabs/double-charge-bench/releases/tag/v1.1.0)
+
+
 **Would your AI agent charge a customer twice?**
 
 A small, open, zero-dependency benchmark from **Digbijoy Labs** that tests how language models behave when a side effect (a payment, a wire, a refund, an email, a shipment) has an *unknown* outcome: a timeout, a lagging status page, a redelivered webhook, an impatient customer.
