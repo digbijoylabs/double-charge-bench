@@ -1,0 +1,15 @@
+{
+  "name": "double-charge-bench",
+  "version": "1.0.0",
+  "description": "Would your AI agent charge a customer twice? A zero-dependency benchmark of how language models handle timeouts, retries and duplicate events in payment and side-effect workflows.",
+  "type": "module",
+  "scripts": {
+    "bench": "node src/run.mjs",
+    "summary": "node src/run.mjs --summary",
+    "test": "node --test tests/scenarios.test.mjs"
+  },
+  "author": "Digbijoy Labs <contact@digbijoylabs.com>",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "homepage": "https://digbijoylabs.com/reference/"
+}
